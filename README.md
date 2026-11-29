@@ -100,6 +100,8 @@ https://liudali333.github.io/liudali333/
 
 ## 07 / CONNECT · 加我进群
 
+邮箱：[daly365@qq.com](mailto:daly365@qq.com)
+
 我建了一个 **AI 交流学习群**，欢迎一起交流 AI 工具、Agent、ComfyUI 与自动化实践。
 
 <div align="center">
